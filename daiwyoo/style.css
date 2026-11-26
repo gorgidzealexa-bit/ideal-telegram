@@ -1,0 +1,111 @@
+body{
+    background-color: whitesmoke;
+    justify-items: center;
+}
+.es img{
+    width: 80px;
+    padding-left: 200px;
+    
+}
+.his{
+    font-weight: bolder;
+    padding-left: 50px;
+}
+.gia{
+    color: hsl(201, 11%, 66%);
+}
+.ios{
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: hsl(171, 66%, 44%);
+    color: white;
+    font-weight: bold;
+}
+.mac{
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: hsl(233, 100%, 69%);
+    color: white;
+    font-weight: bold;
+}
+.text{
+    width: 600px;
+}
+.but{
+    padding-left: 50px;
+    display: flex;
+    gap: 20px;
+}
+.aa{
+    width: 600px;
+}
+.pirv img{
+    width: 600px;
+}
+.cu{
+    font-size: 25px;
+}
+.meor{
+    width: 300px;
+}
+.oska{
+    display: flex;
+    gap: 100px;
+    padding-right: 500px;
+}
+.amanxo{
+    width: 500px;
+}
+.mob{
+    width: 800px;
+}
+.fui{
+    width: 290px;
+    color:hsl(201, 11%, 66%) ;
+}
+.black{
+    width: 250px;
+    text-align: center;
+}
+.esari{
+    display: flex;
+    gap: 100px;
+}
+.images{
+    display: flex;
+    gap: 70px;
+   
+}
+.images img{
+    width: 140px;
+   
+}
+.gias{
+    width: 500px;
+    color:hsl(201, 11%, 66%) ;
+}
+.krem img{
+    width: 60px;
+}
+.sule{
+    display: flex;
+    gap: 100px;
+    
+}
+.newde{
+    display: flex;
+    gap: 20px;
+    padding-top: 30px;
+}
+.dedad{
+    display: flex ;
+    gap: 200px;
+}
+.newde img{
+    width: 20px;
+    height: 20px;
+}
